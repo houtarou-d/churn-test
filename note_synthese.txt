@@ -1,0 +1,9 @@
+Note de synthèse — Prédiction du churn
+
+Les données. J'ai étudié 25 300 lignes de clients après avoir supprimé 200 doublons exacts. Quatre colonnes ont des informations manquantes. Le point important : quand un client n'a pas noté le service, il résilie beaucoup plus souvent (36 % contre 14 %). J'ai donc gardé cette information dans le modèle.
+
+Le modèle. J'ai utilisé un modèle simple (régression logistique), entraîné sur 80 % des données et vérifié sur 20 %. Le modèle obtient un score de 0,78 sur 1 : il classe correctement les clients qui résilient au-dessus de ceux qui restent dans 78 % des cas. C'est un résultat correct. L'intégration de l'information « note manquante » a été utile : sans elle, j'obtenais 0,76.
+
+Les prédictions. Le modèle génère 6 000 probabilités de résiliation pour les clients du fichier test, enregistrées dans predictions.csv.
+
+Limites. Le modèle est simple et linéaire ; les informations manquantes sont remplacées par 0.
