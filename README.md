@@ -6,7 +6,7 @@ Contenu
 - `requirements.txt` : dépendances
 
 Exécution
-1. Ouvrir `churn.ipynb` dans Google Colab.
+1. Ouvrir `churn.ipynb` dans Google Colab. (https://colab.research.google.com/drive/1C5VI6SB79FdP5RtyNaVrocNW30I2pMJH)
 3. Téléverser `train.csv` et `test.csv` à la racine.
 4. Se déplacer a la racine avec 'cd /'
 5. Exécuter toutes les cellules.
